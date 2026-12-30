@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TEAMFIT GYM | Fitness Centre</title>
+<meta name="claude:search" content="Website for TEAMFIT GYM, a fitness centre. Visitors can browse services and a photo gallery, see the Google rating, send a membership enquiry, call or get directions. Black, white and grey design with orange accents.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--panel:#161719;--line:#2e3034;--ink:#fff;--mute:#b4b6bb;--or:#ff6a13;--head:'Barlow Condensed',Impact,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*:before,*:after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;padding-bottom:70px}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#000;z-index:10}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#000;border-bottom:1px solid var(--line)}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.logo{display:inline-block;padding-top:10px;font:800 27px var(--head)}.logo b{color:var(--or)}
+nav{display:flex;gap:20px;overflow-x:auto;padding:6px 0 10px;white-space:nowrap;color:var(--mute);font-size:15px}
+nav a:hover{color:var(--or)}
+.hero{background:repeating-linear-gradient(115deg,transparent 0 38px,#ffffff08 38px 40px),linear-gradient(160deg,#000 45%,#2a2b2f);background-size:cover;background-position:center;padding:64px 0;border-bottom:8px solid var(--or)}
+h1,h2,h3{font-family:var(--head);line-height:1;text-transform:uppercase}
+h1{font-size:clamp(56px,13vw,132px)}h1 span{display:block}
+h2{font-size:clamp(38px,7vw,60px);margin-bottom:16px}
+h3{font-size:24px}
+p{max-width:62ch;color:var(--mute)}
+.hero p{margin:20px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero .btns{margin:0}
+.btn{display:inline-block;border:2px solid var(--or);background:var(--or);color:#000;font:600 17px Barlow,sans-serif;padding:12px 24px;border-radius:4px;cursor:pointer;text-align:center}
+.btn.alt{background:none;color:#fff;border-color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+section{padding:58px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-top:24px}
+.card{background:var(--panel);padding:18px;border-bottom:3px solid var(--line);transition:border-color .2s}
+.card:hover{border-color:var(--or)}.card i{display:block;font-style:normal;font-size:30px;margin-bottom:10px}
+.gallery{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;margin-top:20px}
+.shot{background:var(--panel) center/cover;border:1px dashed #55585e;display:flex;align-items:flex-end;padding:12px;color:var(--mute);font-size:14px}
+.shot:first-child{grid-column:span 2;grid-row:span 2}
+.score{font:800 110px/1 var(--head)}.score small{font-size:40px;color:var(--mute)}.stars{color:var(--or);font-size:26px;letter-spacing:4px}
+ul{list-style:none;margin-top:18px}li{padding:10px 0;border-top:1px solid var(--line)}li:before{content:"✓ ";color:var(--or)}
+form{display:grid;gap:14px;max-width:560px;margin-top:20px}
+label{font-weight:600;display:grid;gap:5px}
+input,select,textarea{width:100%;background:var(--panel);color:#fff;border:1px solid #55585e;border-radius:4px;padding:12px;font:16px Barlow,sans-serif}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+#status{color:#fff;white-space:pre-wrap;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin-top:18px}dt{color:var(--mute)}
+.tbc{color:var(--mute);font-style:italic}
+footer{padding:30px 0;color:var(--mute);font-size:14px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#000;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .btn{padding:8px}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:180px}header .wrap{display:flex;justify-content:space-between;align-items:center}.logo{padding:10px 0}.bar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home">TEAM<b>FIT</b> GYM</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#enquiry">Enquiry</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero" id="home"><div class="wrap">
+<h1><span>Build Strength.</span> <span>Build Confidence.</span> <span style="color:var(--or)">Build Yourself.</span></h1>
+<p>TEAMFIT GYM is a fitness centre with modern, well-maintained equipment, a motivating atmosphere and staff who guide you as you train.</p>
+<div class="btns"><a class="btn" href="#enquiry">Join Now</a><a class="btn alt" href="tel:+917889722724">Call Now</a></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>About us</h2>
+<p>TEAMFIT GYM features modern, well-maintained gym equipment, weights and exercise machines. Our facilities are clean, the atmosphere is motivating, and our supportive staff offer guidance and training tips to help you make the most of every session.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Our services</h2>
+<p>Contact the gym for class timings and availability.</p>
+<div class="grid" id="cards"></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<h2>Gym gallery</h2>
+<div class="gallery" id="shots"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>Customer reviews</h2>
+<div class="score">4.7<small>/5</small></div>
+<div class="stars" aria-hidden="true">★★★★★</div>
+<p>Google rating from 252 reviews.</p>
+<ul><li>Clean facilities</li><li>Modern equipment</li><li>Supportive staff</li></ul>
+</div></section>
+
+<section id="enquiry"><div class="wrap">
+<h2>Membership enquiry</h2>
+<p>Tell us what you'd like to know, then send the message from your phone.</p>
+<form id="form">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Contact number<input name="phone" type="tel" autocomplete="tel" pattern="[0-9+ \-]{10,16}" title="Enter a valid phone number" required></label>
+<label>Membership enquiry<select name="topic"><option>General membership</option><option>Personal training</option><option>Classes</option><option>Youth programmes</option><option>Sauna and spa</option><option>Current operating hours</option></select></label>
+<label>Message (optional)<textarea name="note" rows="3"></textarea></label>
+<button class="btn" type="submit">Send by SMS</button>
+<button class="btn alt" type="button" id="wa" disabled>WhatsApp enquiry (number to be confirmed)</button>
+<p id="status" role="status"></p>
+</form>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact us</h2>
+<dl>
+<dt>Phone</dt><dd><a href="tel:+917889722724">078897 22724</a></dd>
+<dt>Address</dt><dd class="tbc">To be added after verification</dd>
+<dt>Email</dt><dd class="tbc">To be added after verification</dd>
+</dl>
+<div class="btns"><a class="btn" href="tel:+917889722724">Call Now</a><a class="btn alt" href="https://maps.app.goo.gl/QjZmPaxoVEF2BFY87" target="_blank" rel="noopener">Get directions</a></div>
+</div></section>
+
+<section id="hours"><div class="wrap">
+<h2>Opening hours</h2>
+<dl><dt>Opens</dt><dd class="tbc">To be confirmed</dd><dt>Closes</dt><dd>11:00 PM</dd></dl>
+<p style="margin-top:14px">Please contact the gym for current operating hours.</p>
+</div></section>
+</main>
+<footer><div class="wrap">TEAMFIT GYM, Fitness Centre</div></footer>
+<div class="bar"><a class="btn" href="tel:+917889722724">Call Now</a><a class="btn alt" href="#enquiry">Join Now</a></div>
+
+<script>
+// Set to "917889722724" only after confirming the number is on WhatsApp.
+const WHATSAPP = "";
+// Add photos as data URIs or file paths, e.g. HERO = "hero.jpg".
+const HERO = "";
+const PHOTOS = [["Gym floor",""],["Weights area",""],["Exercise machines",""],["Cardio area",""],["Classes",""]];
+
+const services = "🧑‍🏫 Personal Training,🏋️ Weight Training,🤸 Pilates Classes,🎯 Private Lessons,🧖 Sauna,💆 Spa Services,🧘 Yoga Classes,🧒 Youth Classes,⚽ Youth Sports,💃 Zumba,🎶 Dance Fitness Classes,⚡ HIIT Exercise Classes,🕺 Jazzercise,🥊 Kickboxing,🥗 Nutrition Consulting,🏀 Adult Sports,👟 Aerobics,🏊 Aquatics,🧸 Child Care,🔥 CrossFit,🚴 Cycling";
+const $ = s => document.querySelector(s);
+$("#cards").innerHTML = services.split(",").map(s => {
+  const i = s.indexOf(" ");
+  return `<article class="card"><i aria-hidden="true">${s.slice(0,i)}</i><h3>${s.slice(i+1)}</h3></article>`;
+}).join("");
+$("#shots").innerHTML = PHOTOS.map(([n,src]) =>
+  `<div class="shot" role="img" aria-label="${n}"${src ? ` style="background-image:url('${src}')"` : ""}>${src ? "" : n + " photo coming soon"}</div>`).join("");
+if (HERO) $(".hero").style.backgroundImage = `linear-gradient(#000b,#000b),url('${HERO}')`;
+
+const form = $("#form"), wa = $("#wa");
+function message() {
+  const f = new FormData(form);
+  return `Hello TEAMFIT GYM, I have an enquiry.\nName: ${f.get("name")}\nContact: ${f.get("phone")}\nAbout: ${f.get("topic")}\n${f.get("note")}`.trim();
+}
+function show(text) {
+  $("#status").textContent = "Your message is ready. Press send in your messaging app. If it didn't open, copy this and send it to 078897 22724:\n\n" + text;
+}
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const t = message();
+  show(t);
+  location.href = "sms:+917889722724?body=" + encodeURIComponent(t);
+});
+if (WHATSAPP) {
+  wa.disabled = false;
+  wa.textContent = "Enquire on WhatsApp";
+  wa.onclick = () => {
+    if (!form.reportValidity()) return;
+    const t = message();
+    show(t);
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+  };
+}
+</script>
+</body>
+</html>
